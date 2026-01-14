@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.responsive {
+    width: 50%;
+    height: 200px;
+    background-color: rebeccapurple;
+}
+.responsive-div {
+    width: 30vw;
+    height: 20vh;
+    background-color: aquamarine;
+}
+
+/* .responsive-div p {
+
+} */
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    background-color: pink;
+}
+.nav div ul {
+    gap: 25px;
+}
+
+.nav div ul li {
+    /* margin-right: 40px; */
+    display: inline-block;
+    text-decoration: none;
+}
+
+ button {
+    background-color: gray;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.icon {
+    display: none;
+}
+
+@media screen and (max-width: 480px) {
+    .nav div, button {
+        display: none;
+    }   
+}
+
+.icon {
+    display: block !important;
+}
